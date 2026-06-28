@@ -4,7 +4,7 @@ A Windows + Fortnite optimization utility focused on **minimum input delay, low 
 
 It ships as a single **standalone `.exe`** with a GUI where you **individually pick** each tweak. Every change is **backed up before it is applied** and can be undone with one click. Nothing destructive is done — Windows Defender, system files, and security settings are never touched.
 
-![Status](https://github.com/OWNER/REPO/actions/workflows/build.yml/badge.svg)
+![Status](https://github.com/glitchXP4/fps-tweaker/actions/workflows/build.yml/badge.svg)
 
 ---
 
